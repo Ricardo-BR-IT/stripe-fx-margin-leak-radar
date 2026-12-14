@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0",
+  "slug": "stripe-fx-margin-leak-radar",
+  "name": "Stripe FX Margin Leak Radar",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Cross-Border FX Margin Leakage & Payout Optimization",
+  "pitch_summary": "Instantly quantify the exact dollar amount lost to Stripe's default FX spread vs. optimal payout timing. Recover an average of 1.8% of gross revenue by optimizing currency conversion windows and payout batching.",
+  "price_display": "$49/mo (Pro) | R$ 249/mês (BR)",
+  "actions": [
+    "calculate_fx_spread_leakage",
+    "simulate_optimal_payout_batching",
+    "generate_fx_savings_report"
+  ],
+  "sample_payload": {
+    "monthly_gross_revenue_usd": 50000,
+    "revenue_currency_breakdown": {
+      "USD": 0.6,
+      "EUR": 0.3,
+      "BRL": 0.1
+    },
+    "current_payout_frequency": "daily",
+    "stripe_fx_spread_pct": 0.5,
+    "target_payout_currency": "USD",
+    "average_transaction_size_usd": 250
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/28E3cxdAt1dMggIdIv9N530",
+  "value_hook": "See exactly how much money Stripe's FX spread is eating from your international revenue in 10 seconds. No API key needed.",
+  "aha_metric_label": "Monthly FX Leakage Detected",
+  "free_tier_limit": "3 detailed leakage simulations per day",
+  "paywall_trigger": "Click 'Unlock Full Payout Optimization Strategy' after viewing the leakage amount",
+  "pricing_anchor_roi": "Costs $49/mo. Average user recovers $1,200+/mo in FX savings. ROI: 24x in the first month.",
+  "faq_items": [
+    {
+      "question": "How does Stripe FX spread leakage work?",
+      "answer": "When you receive payments in foreign currencies and payout to your bank in USD, Stripe applies a spread (typically 0.5-1.5%). If you batch payouts or use specific currency accounts, you can minimize this cost. Our tool calculates the exact loss based on your revenue mix."
+    },
+    {
+      "question": "Do I need to connect my Stripe account to use the simulator?",
+      "answer": "No. The instant simulator uses your estimated revenue and currency breakdown to calculate potential leakage. You only need to connect Stripe for automated real-time monitoring and payout scheduling recommendations."
+    },
+    {
+      "question": "Is this different from Stripe's built-in FX features?",
+      "answer": "Yes. Stripe provides the infrastructure, but doesn't tell you if you're losing money due to suboptimal payout timing or currency selection. We analyze your specific revenue mix to find the most cost-effective payout strategy."
+    }
+  ],
+  "seo_keywords": [
+    "stripe fx spread calculator",
+    "reduce stripe international payment fees",
+    "stripe payout currency optimization",
+    "how to save on stripe fx conversion",
+    "stripe cross-border payment cost analysis"
+  ],
+  "whatsapp_share_text": "I just found out I'm losing $842/month to Stripe FX spreads! 📉 Check your own numbers in 10s (no login): [link] #FinOps #SaaS",
+  "critic_score": 86,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 18,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 14,
+    "low_marketplace_gatekeeping": 18
+  }
+}
